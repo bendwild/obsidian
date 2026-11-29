@@ -1,6 +1,6 @@
 ---
 created: 2025-04-02T21:03
-modified: 2026-02-02T13:31
+modified: 2026-11-29T23:40:59+01:00
 tags:
   - monthly-review
 description: "- suddenly got the news that I might still be eligible for a BAEF scholarship fucking crazy, quickly scrambled to get my remaining applications in order for american universities\r

@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: 4tsjn-qpv6q
+created: 2026-11-29T01:23:55+01:00

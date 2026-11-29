@@ -1,5 +1,5 @@
 ---
-modified: 2026-10-21T21:45:30+02:00
+modified: 2026-11-29T23:44:22+01:00
 tags:
   - Rheumatologie
   - Dermatologie
@@ -32,7 +32,7 @@ Beeldvorming:
 	- versmallen gewrichtsspleet
 
 [[Labo]]:
-- uitlsuiten andere vormen [[arthritis]]
+- uitsluiten andere vormen [[arthritis]]
 - BSE en CRP vaak gestegen 
 - RF en anti-CCP vaak negatief
 

@@ -3,7 +3,7 @@ tags:
   - Dermatologie
 publish: true
 created: 2025-04-20T00:08
-modified: 2026-10-21T21:39:13+02:00
+modified: 2026-11-29T23:45:06+01:00
 ---
 = essentieel erythematosquameuze huidziekte
 
@@ -48,10 +48,10 @@ modified: 2026-10-21T21:39:13+02:00
 | **PSORIASIS GUTTATA**<br>(= DRUPPELVORMIGE PSORIASIS)     | - wordt typisch gezien als **eerste opstoot** (vaak na keelontsteking bij jongeren)<br>- **druppelvormige, rode spots**<br>- grijs-witte schilfering ev           | - romp en ledematen                                                                                       | ![[image-107.png]]     |                                                                                         |
 | **PSORIASIS INVERSA**<br>(= OMGEKEERDE PSORIASIS)         | - **scherpbegrensde, felle roodheid**<br>- door verweking minder schilfering                                                                                      | - **plooizijden** ledematen<br>- lichaamsplooien                                                          | ![[image-110.png]]<br> | DD schimmelinfectie, gistinfectie<br>                                                   |
 | **PALMOPLANTAIRE (PUSTULOSE) PSORIASIS**                  | - schilfering, scherp begrensd<br>- soms gepaard met **pustels** (= ziekte van Andrew-Barber)                                                                     | - enkel op handpalmen en voetzolen                                                                        | ![[image-112.png]]     | **Roken uitlokkende factor!!**                                                          |
-| **NAGEL PSORIASIS**                                       | - vingerhoedfenomeen<br>- olievlekfenomeen<br>- splinterhemorrhagieën<br>- subunguale hyperkeratose                                                               | - thv nagels                                                                                              | ![[image-113.png]]     | Regelmatige nageltraumata als koebnerfenomeen<br><br>Vaak samen met psoriasis arthritis |
+| **NAGEL PSORIASIS**                                       | - vingerhoedfenomeen<br>- olievlekfenomeen<br>- splinterhemorrhagieën<br>- subunguale hyperkeratose                                                               | - thv nagels                                                                                              | ![[image-113.png]]     | Regelmatige nageltraumata als koebnerfenomeen<br><br>Vaak samen met [[psoriasis arthritis]] |
 | **SCALP PSORIASIS**<br>(= PSORIASIS CAPITIS)              | - witte, dikke schilfering<br>- jeukt enorm, sterk branderig gevoel                                                                                               | - scalp (soms zelfs uitwendige gehoorgang)                                                                | ![[image-114.png]]     | =/= haarroos (hoort bij seborroïsch [[eczeem]])                                         |
 | **PSORIASIS ERTYHODERMIE**                                | - volledige, veralgemeende roodheid huid                                                                                                                          | - gehele huid                                                                                             | ![[image-115.png]]     | CAVE vochtverlies, elektrolytenstoornsisen                                              |
-| **PSORIASIS ARTHRITIS**                                   | - [[arthritis]]<br>- tendinitis<br>- dactylitis<br>- **nagel psoriasis**<br>- oog (voorste uveïtis UNIlateraal)<br>- pitting [[oedeem]] met zwelling handen en voeten | - kan axiaal of meer perifeer                                                                             | ![[image-116.png]]     | Tot 30% van de volwassenen met psoriasis lijdt hieraan!!                                |
+| **[[PSORIASIS ARTHRITIS]]**                                   | - [[arthritis]]<br>- tendinitis<br>- dactylitis<br>- **nagel psoriasis**<br>- oog (voorste uveïtis UNIlateraal)<br>- pitting [[oedeem]] met zwelling handen en voeten | - kan axiaal of meer perifeer                                                                             | ![[image-116.png]]     | Tot 30% van de volwassenen met psoriasis lijdt hieraan!!                                |
 
 > [!ATTENTION] Verschillende vormen van psoriasis kunnen tegelijkertijd opkomen
 
@@ -113,7 +113,7 @@ Bij twijfel:
 
 # Comorbiditeit
 -> psoriasis is een **complexe, chronische, multimorbide ziekte**
-- psoriasis arthritis (PsA) (tot 30%, >>psoriasis vulgaris)
+- [[psoriasis arthritis]] (PsA) (tot 30%, >>psoriasis vulgaris)
 - [[IBD]]
 - uveïtis
 - metabool syndroom ([[Obesitas]], [[Diabetes mellitus]]...)
