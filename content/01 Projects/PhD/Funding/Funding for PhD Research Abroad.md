@@ -1,8 +1,10 @@
 ---
 tags:
-publish:
+  - phd
+  - Funding
+publish: true
 created: 2026-04-12T17:35
-modified: 2026-10-23T14:32:40+02:00
+modified: 2026-12-03T09:19:37+01:00
 ---
 FWO Travel grants
 
