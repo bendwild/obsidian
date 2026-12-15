@@ -3,7 +3,7 @@ tags:
   - NKO
 publish: true
 created: 2025-01-16T22:12
-modified: 2025-10-28T12:46
+modified: 2026-12-14T17:40:08+01:00
 ---
 # Epidemiologie
 - 30/1000 patiënten per jaar bij de huisarts
@@ -86,7 +86,7 @@ Afnemende klachten na enkele dagen tot een week. Koorts tot 5 dagen
 	- beperkte evidentie met mogelijks grote bijwerkingen
 	- mee opletten
 - nasale vasoconstrictoren (Nesivine, Rhinospray)
-	- CAVE **max 7d** (verslaving, beschadiging neusslijmvlies)
+	- CAVE **max 5d** (verslaving, beschadiging neusslijmvlies)
 	- CAVE reboundklachten
 - intranasale [[corticosteroïden]]
 	- overweeg bij: 

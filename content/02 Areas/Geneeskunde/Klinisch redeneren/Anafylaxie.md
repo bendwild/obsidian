@@ -3,7 +3,7 @@ tags:
   - Acute-zorg
 publish: true
 created: 2026-04-12T17:35
-modified: 2026-12-09T21:20:50+01:00
+modified: 2026-12-09T21:27:25+01:00
 ---
 
 > [!INFO] What's in a name?
@@ -53,7 +53,6 @@ modified: 2026-12-09T21:20:50+01:00
 	- krampen 
 	- [[diarree]]
 
-
 > [!ATTENTION] Anafylaxie is zeer waarschijlijk indien 1 van de 3 criteria is voldaan
 > 1. Acuut ziektebegin met huidreactie en/of mucosale reactie + respiratoire klachten / hypotensie / tekens van hypoperfusie ([[syncope]], [[incontinentie]], orthostatisme)
 > 2. Twee of meer van onderstaande symptomen minuten tot uren na contact met **vermoedeiljk** allergeen (basically de orgaansystemen)
@@ -65,8 +64,6 @@ modified: 2026-12-09T21:20:50+01:00
 > 	1. syst less than 90mmHg
 > 	2. syst more than 30% daling
 > Contents
-
-
 
 > [!DANGER] Bifasische reactie
 > - 2de piek zelden erger/even erg als eerste piek (mortaliteit 2de piek 0%)
