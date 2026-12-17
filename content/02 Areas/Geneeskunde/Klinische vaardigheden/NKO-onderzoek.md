@@ -4,9 +4,12 @@ tags:
   - NKO
 publish: true
 created: 2025-01-16T22:12
-modified: 2026-10-06T15:12:22+02:00
+modified: 2026-12-15T18:28:03+01:00
 flashcards:
-  q-236s: { nid: 1791751462586, hash: 7u6mue9q, sync: qmpwktj6 }
+  q-236s:
+    nid: 1791751462586
+    hash: 7u6mue9q
+    sync: qmpwktj6
 ---
 # Onderzoek hals
 
@@ -74,6 +77,7 @@ Patiënt heeft neutrale zithouding met hoofd licht in flexie
         - **intact (geen perforaties)**
         - **niet reactief (geen inflammatie)**
         - normale lichtreflet, geen littekens, grijs-witte kleur, geen retractie of bulging.
+        - ![[Pasted image 20261215165738.png]]
         
     - Anatomische herkenningspunten
         - Lichtreflex van Politzer: Triangulair met de punt eindigend in de umbo in het voorste onderste kwadrant.
@@ -84,6 +88,7 @@ Patiënt heeft neutrale zithouding met hoofd licht in flexie
         - Chorda tympani: Een witte streng in het achterste bovenste kwadrant.
         - Het ronde venster: Zwarte schaduw in het achterste onderste kwadrant.
         - Voorste en achterste ligamentum mallei: Verdeelt het trommelvlies in het bovenste pars flaccida en het onderste pars tensa.
+        - zie [hier](rch.org.au / Clinical Practice Guidelines : Acute otitis media)
 	    
     - Acute [[otitis media]]
         - Vaatinjectie langs steel van de malleus (kan ook door inbrengen oorspeculum of huilen bij kinderen)
@@ -92,6 +97,7 @@ Patiënt heeft neutrale zithouding met hoofd licht in flexie
             - Eerste zekerheidsteken van inflammatie
         - Bulging trommelvlies
             - Meest uitgesproken in achterste bovenste kwadrant
+        - ![[Pasted image 20261215165727.png]]
 
 - Oorsmeerprop verwijderen
     - Oor naar boven en achter trekken en met oorspuit of spuit van 100cc tot op lichaamstemperatuur opgewarmd water naar boven en achter spuiten op het dak van de gehoorgang.

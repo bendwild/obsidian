@@ -1,9 +1,11 @@
 ---
 tags:
-publish:
+  - Family-Medicine
+publish: true
 created: 2026-04-12T17:35
-modified: 2026-11-10T10:47:06+01:00
+modified: 2026-12-15T17:00:27+01:00
 ---
+# Voor patiënten
 
 | <span class="ptb" style="background:#6D28D9">Naam</span> | <span class="ptb" style="background:#6D28D9">Beschrijving</span> | <span class="ptb" style="background:#6D28D9">Link</span> |
 | --------------- | ------------ | ---------------------- |

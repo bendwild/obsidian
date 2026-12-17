@@ -4,7 +4,7 @@ tags:
   - Acute-zorg
 publish: true
 created: 2025-02-02T13:22
-modified: 2025-10-28T12:46
+modified: 2026-12-15T11:58:43+01:00
 ---
 # Pathofysiologie
 = treedt voornamelijk op als **verwikkeling van een [[DVT]] (40-50% bij patiënten met [[DVT]] OL -> LE)
@@ -15,10 +15,10 @@ modified: 2025-10-28T12:46
 	- heelkunde met >30 mins anaesthesie
 - *BESCHADIGING VENENWAND*
 	- [[Obesitas]]
-	- COVID-19
+	- [[COVID]]-19
 	- leeftijd >40j
 	- fractuur been/[[Majeur trauma]]
-	- varices
+	- [[varices]]
 	- post-operatief
 	- IV-lijnen
 - *TOEGENOMEN STOLBAARHEID BLOED*
@@ -42,6 +42,7 @@ modified: 2025-10-28T12:46
 > [!ATTENTION] CAVE vaak zeer aspecifieke symptomen
 > -> bv bij 50% longembolen is er geen [[dyspneu]]
 > -> eerder combinatie van aspecifieke symptomen
+> -> wordt vaak gezien als **THE GREAT IMITATOR**
 
 ## Klinisch onderzoek
 [[Respiratoir onderzoek]]
